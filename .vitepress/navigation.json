@@ -1,0 +1,179 @@
+{
+  "/topics/ns3/": [
+    {
+      "text": "ns-3",
+      "link": "/topics/ns3/"
+    },
+    {
+      "text": "ns-3 源码阅读",
+      "items": [
+        {
+          "text": "彻底理解 ns-3 的 Ptr：从引用计数到 RDMA 对象生命周期",
+          "link": "/posts/ns3-ptr-reference-count/"
+        },
+        {
+          "text": "彻底理解 ns-3 对象系统：Object、TypeId 和 Attribute",
+          "link": "/posts/ns3-object-typeid-attribute/"
+        },
+        {
+          "text": "彻底理解 ns-3 事件系统：Simulator、EventId 和 RDMA 定时器",
+          "link": "/posts/ns3-simulator-eventid-rdma-timers/"
+        },
+        {
+          "text": "彻底理解 ns-3 的 Packet：Header、Tag、Buffer 和 RDMA 报文生命周期",
+          "link": "/posts/ns3-packet-header-tag-buffer-rdma/"
+        },
+        {
+          "text": "彻底理解 ns-3 的 Tag：PacketTag、ByteTag 和 RDMA 仿真元信息",
+          "link": "/posts/ns3-tag-packettag-bytetag-rdma/"
+        }
+      ]
+    }
+  ],
+  "/topics/rdma/": [
+    {
+      "text": "RDMA 笔记",
+      "link": "/topics/rdma/"
+    },
+    {
+      "text": "RDMA / DCQCN 源码与模型",
+      "items": [
+        {
+          "text": "DCQCN 流体模型详细推导",
+          "link": "/posts/dcqcn-fluid-model/"
+        },
+        {
+          "text": "从 C++ 虚函数到 RDMA 拥塞控制接口重构",
+          "link": "/posts/rdma-congestion-controller-interface/"
+        }
+      ]
+    }
+  ],
+  "/topics/cpp/": [
+    {
+      "text": "C++",
+      "link": "/topics/cpp/"
+    },
+    {
+      "text": "C++ 系统补课",
+      "items": [
+        {
+          "text": "从零建立 C++ 知识地图",
+          "link": "/posts/cpp-systematic-learning-map/"
+        },
+        {
+          "text": "程序、变量、类型和值",
+          "link": "/posts/cpp-program-variable-type-value/"
+        },
+        {
+          "text": "内存、地址和指针",
+          "link": "/posts/cpp-memory-address-pointer/"
+        },
+        {
+          "text": "引用、const 引用和函数参数",
+          "link": "/posts/cpp-reference-const-reference-parameters/"
+        },
+        {
+          "text": "函数、返回值和参数传递",
+          "link": "/posts/cpp-functions-return-parameters/"
+        },
+        {
+          "text": "const：从 const int 到 const 成员函数",
+          "link": "/posts/cpp-const-from-variable-to-member-function/"
+        },
+        {
+          "text": "class 和 struct：对象到底是什么",
+          "link": "/posts/cpp-class-struct-object/"
+        },
+        {
+          "text": "构造函数、初始化列表和 this 指针",
+          "link": "/posts/cpp-constructor-initializer-this/"
+        },
+        {
+          "text": "析构函数、栈对象、堆对象和 RAII",
+          "link": "/posts/cpp-destructor-lifetime-raii/"
+        },
+        {
+          "text": "拷贝构造、赋值运算符和对象复制",
+          "link": "/posts/cpp-copy-constructor-assignment/"
+        },
+        {
+          "text": "继承、多态、virtual 和 override",
+          "link": "/posts/cpp-inheritance-polymorphism-virtual-override/"
+        },
+        {
+          "text": "纯虚函数、接口类和虚析构函数",
+          "link": "/posts/cpp-pure-virtual-interface-virtual-destructor/"
+        },
+        {
+          "text": "头文件、源文件、include 和 namespace",
+          "link": "/posts/cpp-header-source-include-namespace/"
+        },
+        {
+          "text": "编译、链接、库和构建系统",
+          "link": "/posts/cpp-compile-link-library-build/"
+        },
+        {
+          "text": "STL 入门：string、vector、map 和 iterator",
+          "link": "/posts/cpp-stl-string-vector-map-iterator/"
+        },
+        {
+          "text": "函数指针、成员函数指针和 lambda",
+          "link": "/posts/cpp-function-pointer-member-pointer-lambda/"
+        },
+        {
+          "text": "模板：template、typename 和泛型",
+          "link": "/posts/cpp-template-typename-generic/"
+        },
+        {
+          "text": "智能指针和资源管理",
+          "link": "/posts/cpp-smart-pointer-resource-management/"
+        },
+        {
+          "text": "回到 ns-3：Ptr<T>、Object、Simulator、Packet",
+          "link": "/posts/cpp-back-to-ns3-rdma-source-reading/"
+        }
+      ]
+    },
+    {
+      "text": "C++ 工程实践",
+      "items": [
+        {
+          "text": "彻底理解 C++ 智能指针：从 new/delete 到 RAII",
+          "link": "/posts/cpp-smart-pointers-raii/"
+        },
+        {
+          "text": "彻底理解 C++ 模板：从 Ptr<T> 看懂 typename 和尖括号",
+          "link": "/posts/cpp-templates-from-ns3-ptr/"
+        }
+      ]
+    }
+  ],
+  "/topics/tools/": [
+    {
+      "text": "工具",
+      "link": "/topics/tools/"
+    },
+    {
+      "text": "工具与环境",
+      "items": [
+        {
+          "text": "从零把代码推送到 GitHub/Gitee：创建仓库、配置 SSH、push、clone 和同步",
+          "link": "/posts/git/"
+        },
+        {
+          "text": "Git 指令系统整理：从 status、branch 到 reset、merge 和远程同步",
+          "link": "/posts/git-command-workflow/"
+        },
+        {
+          "text": "让 WSL2 使用 Windows 下的代理网络",
+          "link": "/posts/wsl2-use-windows-proxy/"
+        },
+        {
+          "text": "解决 ns-3 源码在 VS Code 中的 IntelliSense 红线",
+          "link": "/posts/ns3-vscode-intellisense-workspacefolder/"
+        }
+      ]
+    }
+  ]
+}
